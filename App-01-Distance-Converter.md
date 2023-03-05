@@ -46,49 +46,42 @@ Only one of the the following features is required to achieve an outstanding app
 
 ## Required Screen Shots
 ### Screen Shot 1 
-One Sample Conversion with valid data
-*The student must replace this screen shot with a similar one containing their name.*
+![Screenshot (13)](https://user-images.githubusercontent.com/82425897/222986181-3c973c84-e910-472e-b9af-73fc0a69c486.png)
+
 
 
 ### Screen Shot 2 
-Entering an invalid distance. 
-This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
-and the system display a sensible error message and prompts the user again.
+![Screenshot (14)](https://user-images.githubusercontent.com/82425897/222986198-45252a6f-d1a2-4933-9f15-555416f16510.png)
+
 ### Screen Shot 3
-Entering an invalid choice of distance unit.
-If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
-### Screen Shot 4
-Screen shots showing that the outstanding features are working
+![Screenshot (15)](https://user-images.githubusercontent.com/82425897/222986210-f4f48d50-7c6b-40c6-b116-c471c7f0cef8.png)
 
-## Feature Testing
-### Unit Testing (50% of Testing)
-For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
+### Advanced features screenshot
 
+added more choices in the input and output units
+
+![Screenshot (14)](https://user-images.githubusercontent.com/82425897/222986952-66085d17-5f3f-4331-8bd0-80a35009782c.png)
 
 
-*This screen shot needs replacing by the students own unit testing*
+
 
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 02 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 03 | Miles to Metres | metres = 2.0 | 3218.69 |  | |
-| 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 01 | Miles to Feet | miles = 2.0 | 10560 | 10560 | accurate  |
+| 02 | Feet to Miles | feet = 10560 | 2.0 | 2.0 | accurate |
+| 03 | Miles to Metres | metres = 2.0 | 3218.69 | 3218.69 | accurate |
+| 04 | Metres to Miles | metres = 3218.69 | 2.0 | 2.0 | accurate |
+| 05 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | accurate |
+| 06 | Feet to Metres | feet = 6.56168 | 2.0 | 2.0 | accurate |
 
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message & repeat| error message no repeat | almost accurate but no repeat |
+| 02 | Invalid distance | miles = -50 | Error Message & repeat |  error message no repeat | almost accurate but no repeat |
+| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | error message no repeat | almost accurate but no repeat |
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. As Mr.Derek our tutor was ill and the timing for nicks classes and our classes were not the same we didn't have the support that we needed to fix the issues with the code and we had online classes but it wasn't enough for understanding and fixing the issues as face to face classes are more effective 
