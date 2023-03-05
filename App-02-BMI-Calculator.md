@@ -36,7 +36,6 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 9. Outputs error message when an invalid number is entered
 10. Outputs an error message when an invalid choice is entered
 
-![Imperial BMI Units](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI%20Classification%20Imperial.png)
 
 ## Outstanding Features (85%)
 11. A Mobile Phone App version of the calculator or
