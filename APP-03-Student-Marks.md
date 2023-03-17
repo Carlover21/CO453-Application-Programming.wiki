@@ -28,20 +28,27 @@ The first version of this application will allow a tutor to enter a single mark 
 <img width="657" alt="225747725-0ed654db-f642-416c-afa8-836e39e601e2" src="https://user-images.githubusercontent.com/82425897/225876922-0e118c2f-9322-437a-9c96-f10efb8eb814.png">
 
 ### UML: Class Diagram 
+![Screenshot (21)](https://user-images.githubusercontent.com/82425897/225930222-091effc8-c563-400a-a2b8-36603e96deeb.png)
 
 ## Testing
+![Screenshot (16)](https://user-images.githubusercontent.com/82425897/225928399-4d7512c9-2dca-41d2-9447-ac5fa9ded6de.png)
+![Screenshot (17)](https://user-images.githubusercontent.com/82425897/225928421-c14a8dea-7033-406c-a868-3a1bba6fc3c0.png)
+![Screenshot (18)](https://user-images.githubusercontent.com/82425897/225928443-58c89a25-98e5-43c5-94cc-c4893de9f2b4.png)
+![Screenshot (20)](https://user-images.githubusercontent.com/82425897/225929287-177250b3-651a-4d45-9d6e-6c117d00c104.png)
 
 ### Console Screen Shot
-*Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
+![Screenshot (16)](https://user-images.githubusercontent.com/82425897/225928399-4d7512c9-2dca-41d2-9447-ac5fa9ded6de.png)
+![Screenshot (17)](https://user-images.githubusercontent.com/82425897/225928421-c14a8dea-7033-406c-a868-3a1bba6fc3c0.png)
+![Screenshot (18)](https://user-images.githubusercontent.com/82425897/225928443-58c89a25-98e5-43c5-94cc-c4893de9f2b4.png)
 
-![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
 
 ### Results of Unit Testing
-*Unit testing screen shot to be inserted by the student*
+![Screenshot (19)](https://user-images.githubusercontent.com/82425897/225929176-fb1d847c-20e0-4375-b49d-024ec3d7a1ac.png)
+
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Improve the application style.
+2. Make a mobile app.
+3. Create a code for displaying a pie chart.
+4. Getting all passes on the Testing.
+5. Finishing the grade profile.
