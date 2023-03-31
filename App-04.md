@@ -37,8 +37,7 @@ The user can:-
 [Example Use Case Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/App04%20UseCaseDiagram.pdf)
 
 ### UML: Class Diagram
-*to be replaced by the student*      
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
+![image](https://user-images.githubusercontent.com/82425897/229008241-c7d416f9-f8ac-4a02-8a37-5eaf129dc835.png)
 
 ## Testing
 *Just add a screen shot of the 9 features listed*
