@@ -47,8 +47,8 @@ The user can:-
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Less advance features made.
+2. Likes and unlike feature was not applied appropriately.
+3. Limited features added.
+4. Web version of the app can be made.
+5. Mobile web application can be made.
